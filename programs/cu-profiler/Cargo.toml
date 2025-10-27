@@ -1,0 +1,12 @@
+[package]
+name = "cu-profiler"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anchor-lang = { version = "0.30", features = ["init-if-needed"] }
+solana-program = "1.18"
+sha2 = "0.10"
+
+[lib]
+crate-type = ["cdylib", "lib"]

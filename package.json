@@ -1,0 +1,33 @@
+{
+  "name": "cu-profiler",
+  "version": "0.1.0",
+  "description": "Solana CU Profiler - Full Stack",
+  "scripts": {
+    "anchor": "anchor",
+    "build": "anchor build",
+    "test": "anchor test",
+    "api": "cd api && cargo run",
+    "dev": "concurrently \"yarn api\" \"cd frontend && yarn dev\"",
+    "lint": "eslint . --ext .ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.30.0",
+    "@solana/web3.js": "^1.95.0",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@vercel/analytics": "^1.5.0",
+    "geist": "^1.5.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/chai": "^4.3.0",
+    "@types/mocha": "^10.0.0",
+    "@types/node": "^20.0.0",
+    "chai": "^4.3.0",
+    "concurrently": "^8.2.0",
+    "mocha": "^10.0.0",
+    "ts-mocha": "^10.0.0",
+    "typescript": "^5.0.0"
+  }
+}
